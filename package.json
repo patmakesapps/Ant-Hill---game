@@ -1,0 +1,12 @@
+{
+  "name": "ant-hill-smash",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local multiplayer browser game: squish ants before they reach the hill.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

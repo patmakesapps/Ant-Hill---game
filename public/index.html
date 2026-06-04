@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ant Hill Smash</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-wrap" aria-label="Ant Hill Smash game board">
+        <canvas id="game" width="1600" height="900"></canvas>
+        <div id="toast" class="toast" aria-live="polite"></div>
+
+        <div id="lobby" class="lobby hidden">
+          <div class="lobby-card">
+            <h2>Lobby</h2>
+            <p id="lobbyHint" class="lobby-hint">Waiting for players...</p>
+            <ul id="lobbyPlayers" class="lobby-players"></ul>
+            <button id="startBtn" type="button" class="start-btn">Start Game</button>
+            <p class="lobby-note">Share your computer's IP so others on the same Wi-Fi can join, then hit start.</p>
+          </div>
+        </div>
+
+        <form id="join" class="join">
+          <label for="name">Name</label>
+          <div class="join-row">
+            <input id="name" name="name" maxlength="18" autocomplete="nickname" placeholder="Player" />
+            <button type="submit">Join</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="panel">
+        <header>
+          <h1>Ant Hill Smash</h1>
+          <p id="status">Connecting...</p>
+        </header>
+
+        <div class="meter" aria-label="Hill health">
+          <span id="healthFill"></span>
+        </div>
+
+        <div class="stats">
+          <div>
+            <span>Wave</span>
+            <strong id="wave">1</strong>
+          </div>
+          <div>
+            <span>Ants</span>
+            <strong id="antCount">0</strong>
+          </div>
+        </div>
+
+        <section>
+          <h2>Scoreboard</h2>
+          <ol id="scoreboard" class="scoreboard"></ol>
+        </section>
+
+        <section class="values">
+          <h2>Points</h2>
+          <p><b>10</b> normal ant</p>
+          <p><b>18</b> big fast ant</p>
+          <p><b>+6/+12/+18</b> food bonus</p>
+          <p><b>+streak</b> clean hits</p>
+        </section>
+      </aside>
+    </main>
+
+    <script src="/game.js" defer></script>
+  </body>
+</html>
